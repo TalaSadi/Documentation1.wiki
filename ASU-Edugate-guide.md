@@ -3,7 +3,11 @@
 * [How to submit an Assignment in Edugate?](https://github.com/TalaSadi/Documentation1/wiki/ASU-Edugate-guide/_edit)
 ## What is Edugate?
  Edugate is an educational platform or portal. Educational institutions often use platforms like Edugate to manage various aspects of their operations, including student enrollment, course registration, grading, communication, and sometimes even online learning resources.
+## How to change the language in Edugate?
+1.**Login to Edugate**: Log in to your Edugate account using your credentials provided by your educational institution.
+![](https://github.com/TalaSadi/Documentation1/blob/main/1.PNG)
 
+2. click on the language in the upper bar 
 ## How to submit an assignment in Edugate?
 1. **Login to Edugate**: Log in to your Edugate account using your credentials provided by your educational institution.
 ![](https://github.com/TalaSadi/Documentation1/blob/main/1.PNG)
