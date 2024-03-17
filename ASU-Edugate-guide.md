@@ -20,8 +20,9 @@
 5. **Read the instructions Carefully**: Before submitting your assignment, make sure to read the instructions provided by your instructor thoroughly. Pay close attention to any specific formatting requirements, file types allowed, or additional materials to be included.
 ![](https://github.com/TalaSadi/Documentation1/blob/main/ins.PNG)
 
-5. **Drag  and Drop files**
+6. **Drag  and Drop files**
 ![](https://github.com/TalaSadi/Documentation1/blob/main/Screenshot%20(50).png)
-6. **click on save changes**
+
+7. **click on save changes**
 
 ![](https://github.com/TalaSadi/Documentation1/blob/main/save.PNG)
