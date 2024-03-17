@@ -21,6 +21,7 @@
 
 5. **Drag  and Drop files**
 ![](https://github.com/TalaSadi/Documentation1/blob/main/Screenshot%20(50).png)
+6. **click on save changes**
 ## Table of contents:
 * [What is Edugate?](https://github.com/TalaSadi/Documentation1/wiki/ASU-Edugate-guide/_edit)
 * [How to submit an Assignment in Edugate?](https://github.com/TalaSadi/Documentation1/wiki/ASU-Edugate-guide/_edit)
