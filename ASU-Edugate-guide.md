@@ -10,9 +10,14 @@
 
 
 3. **Find the Assignment**: Locate the specific assignment you need to submit. It might be listed along with the details such as the due date, instructions, and any attachments provided by your instructor.
+![assignment](https://github.com/TalaSadi/Documentation1/blob/main/assignment.PNG)
 
-4. **Read Instructions Carefully**: Before submitting your assignment, make sure to read the instructions provided by your instructor thoroughly. Pay close attention to any specific formatting requirements, file types allowed, or additional materials to be included.
+4. **press on Add a submission**
+
+5. **Read the instructions Carefully**: Before submitting your assignment, make sure to read the instructions provided by your instructor thoroughly. Pay close attention to any specific formatting requirements, file types allowed, or additional materials to be included.
+
 5. **submit the Assignment**
+
 ## Table of contents:
 * [What is Edugate?](https://github.com/TalaSadi/Documentation1/wiki/ASU-Edugate-guide/_edit)
 * [How to submit an Assignment in Edugate?](https://github.com/TalaSadi/Documentation1/wiki/ASU-Edugate-guide/_edit)
