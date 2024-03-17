@@ -15,7 +15,9 @@
 4. **press on Add a submission**
 
 ![](https://github.com/TalaSadi/Documentation1/blob/main/submit.PNG)
+
 5. **Read the instructions Carefully**: Before submitting your assignment, make sure to read the instructions provided by your instructor thoroughly. Pay close attention to any specific formatting requirements, file types allowed, or additional materials to be included.
+![](https://github.com/TalaSadi/Documentation1/blob/main/ins.PNG)
 
 5. **submit the Assignment**
 
