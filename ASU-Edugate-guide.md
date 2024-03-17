@@ -19,8 +19,8 @@
 5. **Read the instructions Carefully**: Before submitting your assignment, make sure to read the instructions provided by your instructor thoroughly. Pay close attention to any specific formatting requirements, file types allowed, or additional materials to be included.
 ![](https://github.com/TalaSadi/Documentation1/blob/main/ins.PNG)
 
-5. **submit the Assignment**
-
+5. **Drag  and Drop files**
+![](https://github.com/TalaSadi/Documentation1/blob/main/Capture.PNG)
 ## Table of contents:
 * [What is Edugate?](https://github.com/TalaSadi/Documentation1/wiki/ASU-Edugate-guide/_edit)
 * [How to submit an Assignment in Edugate?](https://github.com/TalaSadi/Documentation1/wiki/ASU-Edugate-guide/_edit)
